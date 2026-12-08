@@ -56,7 +56,7 @@ Once installed, tag the skill with **`@editorial-paper-shorts`** in any of these
 
 Every rendered video uses strict 9:16 safe zones, `-14 LUFS` broadcast loudness, and SFX-only audio (zero background music) so you can add trending Reels/Shorts music cleanly.
 
-> **Customization Tip:** You can also ask the AI to customize the skill for your brand — for example, adding your own subtle `yourdomain.com` watermark, custom color palette, or channel sign-off.
+> **Customization Tip:** Want something applied to **every** video automatically (like your own `yourdomain.com` watermark, custom background sound effects/music, brand colors, or channel sign-off)? Just tell Gemini: *"Add a rule to this skill for [your requirement]"* — and it will update your `SKILL.md` permanently.
 
 ---
 

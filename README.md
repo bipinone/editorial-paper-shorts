@@ -56,7 +56,7 @@ Once installed, tag the skill with **`@editorial-paper-shorts`** in any of these
 
 Every rendered video uses strict 9:16 safe zones, `-14 LUFS` broadcast loudness, and SFX-only audio (zero background music) so you can add trending Reels/Shorts music cleanly.
 
-> **Customization Tip:** Want something applied to **every** video automatically (like your own `yourdomain.com` watermark, custom background sound effects/music, brand colors, or channel sign-off)? Just tell Gemini: *"Add a rule to this skill for [your requirement]"* — and it will update your `SKILL.md` permanently.
+> **Customization Tip:** `9:16` (`1080x1920`) and `16:9` (`1920x1080`) are built in by default. Want a **custom video size / aspect ratio** (like `1:1` or `4:5`), or something applied to **every** video automatically (like your own `yourdomain.com` watermark, custom background sound effects/music, brand colors, or channel sign-off)? Just tell Gemini: *"Add a rule to this skill for [your requirement]"* — and it will update your `SKILL.md` permanently.
 
 ---
 

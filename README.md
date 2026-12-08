@@ -10,6 +10,10 @@
 
 ---
 
+> **Why This Exists (Free Alternative to Paid Workflows):** Creators often spend heavy money on paid editing tools or expensive **Claude** subscriptions to produce this exact style of high-retention paper-cutout Shorts & Reels. With this open-source skill, you can now generate the same studio-grade videos **for free using Gemini** — right from topic research to final 1080p MP4 render.
+
+---
+
 ## Why Editorial Paper Shorts?
 
 Most AI video generators rely on repetitive static templates that social algorithms penalize. **Editorial Paper Shorts** enforces an **Anti-Template Standard**:

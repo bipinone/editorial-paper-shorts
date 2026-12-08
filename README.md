@@ -33,7 +33,34 @@ Most AI video generators rely on repetitive static templates that social algorit
 
 ---
 
-## Installation
+## How to Use (Step-by-Step)
+
+### 1. Install the Skill in Chat
+1. Open a new **Task** and select **Deep Analysis** / **Gemini Neon** (or your preferred AI model).
+2. Download [`SKILL.md`](SKILL.md) from this repo and **upload it into the chat**.
+3. Send:
+   > *"Install this skill."*
+
+### 2. Tag `@editorial-paper-shorts` & Create Videos
+Once installed, tag the skill with **`@editorial-paper-shorts`** in any of these 3 ways:
+
+- **Option A — Full Auto (Topic Research -> Video):**
+  > *"`@editorial-paper-shorts` Find trending topics and build a 1-minute Hinglish Short."*
+- **Option B — From Your Script or Topic:**
+  > *"`@editorial-paper-shorts` Here is my topic / voiceover script — create the storyboard and visual plan."*
+- **Option C — Direct Voiceover + Reference Images (Fastest):**
+  1. Upload your **voiceover audio** (`.mp3` or `.wav`).
+  2. *(Optional)* Attach **real reference photo(s)** of your subject.
+  3. Tag **`@editorial-paper-shorts`** and say:
+     > *"Create the video from this voiceover and reference image."*
+
+Every rendered video uses strict 9:16 safe zones, `-14 LUFS` broadcast loudness, and SFX-only audio (zero background music) so you can add trending Reels/Shorts music cleanly.
+
+> **Customization Tip:** You can also ask the AI to customize the skill for your brand — for example, adding your own subtle `yourdomain.com` watermark, custom color palette, or channel sign-off.
+
+---
+
+## Manual Installation (CLI / Local)
 
 Copy [`SKILL.md`](SKILL.md) into your AI coding assistant's skills directory:
 
@@ -53,14 +80,6 @@ pip install pycairo opencv-python numpy
 ```
 
 Ensure `ffmpeg` and `ffprobe` are installed and available in your `PATH`.
-
----
-
-## Quick Start
-
-After installing `SKILL.md`, prompt your AI agent:
-
-> *"Use the `editorial-paper-shorts` skill to find trending topics and create a 1-minute Hinglish Short."*
 
 ---
 

@@ -83,6 +83,17 @@ Ensure `ffmpeg` and `ffprobe` are installed and available in your `PATH`.
 
 ---
 
+## Demo Output (Rendered with This Skill)
+
+A 10-second `9:16` (`1080x1920`, 30 fps) editorial paper-cutout demo rendered directly in Python using [`examples/render_demo.py`](examples/render_demo.py) with synced `-14 LUFS` SFX-only audio:
+
+- **Video:** [`examples/demo_editorial_shorts.mp4`](examples/demo_editorial_shorts.mp4)
+- **Visual QC Contact Sheet:**
+
+![Editorial Paper Shorts Contact Sheet](examples/contact_sheet.png)
+
+---
+
 ## Keywords & Use Cases
 
 `ai-video-generator` · `youtube-shorts-automation` · `instagram-reels-generator` · `hinglish-scripts` · `pycairo` · `ffmpeg` · `stop-motion-animation` · `agent-skill` · `paper-cutout` · `claude-skills` · `antigravity-skills`
